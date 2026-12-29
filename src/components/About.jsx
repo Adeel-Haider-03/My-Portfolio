@@ -15,11 +15,11 @@ function About() {
             Who I am?
           </p>
           <p className="text-gray-200 my-4 text-sm lg:text-lg">
-            {`I'm a passionate Full Stack Developer and final-year Computer Science student at UET Peshawar.I specialize in building modern, scalable web applications using technologies like React.js, Node.js, MongoDB, and Express.js.I enjoy turning complex problems into simple, user-friendly solutions through clean code and intuitive design.
+            {`I'm a passionate Full Stack Developer and Computer Science graduate from UET Peshawar. I specialize in building modern, scalable web applications using technologies like React.js, Node.js, MongoDB, and Express.js. I enjoy turning complex problems into simple, user-friendly solutions through clean code and intuitive design.
 
 Beyond code, I thrive in collaborative environments, value continuous learning, and love bringing ideas to life whether it’s improving frontend performance or designing clean RESTful APIs.
 
-I’m currently looking for remote or hybrid internships and junior developer roles, where I can grow under mentorship, contribute to meaningful projects, and level up in a professional team setting.
+I recently completed a remote Software Engineering internship at DevLogix, where I built TypeScript and Node.js APIs with secure authentication and role-based access. I’m now looking for remote or hybrid full stack developer roles where I can contribute to meaningful projects and keep growing with a professional team.
 
 Let’s build something great together.`}
           </p>

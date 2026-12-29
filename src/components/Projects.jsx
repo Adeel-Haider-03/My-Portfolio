@@ -41,7 +41,7 @@ function Projects() {
 
       <SingleCard
         title={"ATS Resume Checker"}
-        description={"An AI-powered resume analysis tool with ~85% PDF parsing accuracy that checks resumes against ATS standards and delivers actionable improvement insights using Google Generative AI."}
+        description={"An AI-powered tool that extracts text from a PDF resume, scores it against a job description, and suggests specific improvements using Google Gemini."}
         LiveUrl={"https://my-ats-resume-checker.vercel.app/"}
         GithubUrl={"https://github.com/Adeel-Haider-03/ATS-Resume-Checker"}
         src={"./ATS.png"}

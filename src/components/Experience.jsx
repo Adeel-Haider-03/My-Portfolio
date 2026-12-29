@@ -1,6 +1,30 @@
 import React from 'react'
 import { BackgroundGradient } from './cards/ExperienceCard'
 
+const experiences = [
+  {
+    role: 'Software Engineering Intern',
+    company: 'DevLogix',
+    period: 'Aug 2026 – Oct 2026 · Remote',
+    summary:
+      'Built TypeScript and Node.js APIs for a client portal and the company website, covering JWT authentication, role-based access control, and file permissions.',
+  },
+  {
+    role: 'Freelance Web Developer',
+    company: 'Self-employed',
+    period: 'Jan 2025 – Present · Remote',
+    summary:
+      'Build and support responsive WordPress websites for local businesses with a fellow developer, from requirements to launch.',
+  },
+  {
+    role: 'Web Developer Intern',
+    company: 'Digital Empowerment Network',
+    period: 'Sep 2024 – Oct 2024 · Remote',
+    summary:
+      'Built five interactive browser tools with HTML, CSS, and JavaScript, and fixed layout differences across browsers.',
+  },
+]
+
 function Experience() {
   return (
     <div id='experience' className='text-center'>
@@ -14,26 +38,15 @@ function Experience() {
         </div>
       </div>
 
-      <div className='grid grid-cols-1 lg:grid-cols-2 md:grid-cols-2 gap-8 mx-6'>
-        {/* Junior Web Developer Card */}
-        <BackgroundGradient className={`w-64 h-64 flex flex-col items-center justify-center p-4`} containerClassName={`flex justify-center mb-3`}>
-          <h1 className='text-4xl mb-4 text-white'>Frontend Internship</h1>
-          <span className='text-xs text-green-600'>Digital Empowernment Network</span>
-          <p className='text-md text-white mb-2'>
-            Developed and maintained front-end features for various websites using HTML, CSS, and JavaScript.
-          </p>
-          
-        </BackgroundGradient>
-
-        {/* Software Engineer Card */}
-        <BackgroundGradient className={`w-64 h-64 flex flex-col items-center justify-center p-4`} containerClassName={`flex justify-center mb-3`}>
-          <h1 className='text-4xl mb-4 text-white'>Software Engineer</h1>
-          <span className='text-xs text-green-600'>Self employed</span>
-          <p className='text-md text-white mb-2'>
-            Collaborated in a team to design, build, and deploy full-stack web applications using React and Node.js.
-          </p>
-          
-        </BackgroundGradient>
+      <div className='grid grid-cols-1 lg:grid-cols-3 gap-8 mx-6'>
+        {experiences.map(({ role, company, period, summary }) => (
+          <BackgroundGradient key={company} className='w-72 min-h-72 h-full flex flex-col items-center justify-center p-4' containerClassName='flex justify-center mb-3'>
+            <h1 className='text-2xl mb-2 text-white'>{role}</h1>
+            <span className='text-sm text-green-500'>{company}</span>
+            <span className='text-xs text-gray-400 mb-3'>{period}</span>
+            <p className='text-sm text-white'>{summary}</p>
+          </BackgroundGradient>
+        ))}
       </div>
     </div>
   )
